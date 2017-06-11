@@ -17,6 +17,10 @@ Welcome to the collage wiki!
       "status":"error"
   }`
 
+
+
+
+
 ## Get: https://collage-jhin.c9users.io/api/collage_amici
  ### Headers	Authorization : Bearer {Access Token}
  ### Response:
